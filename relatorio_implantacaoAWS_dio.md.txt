@@ -1,0 +1,94 @@
+# RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
+
+**Data:** 14/05/2026
+**Empresa:** Abstergo Industries
+**Responsável:** Victor
+
+---
+
+# Introdução
+
+Este relatório apresenta o processo de implementação de ferramentas AWS na empresa Abstergo Industries, realizado pela equipe responsável pelo projeto. O objetivo principal foi selecionar e implementar 3 serviços da AWS com foco na redução imediata de custos operacionais, melhoria da escalabilidade dos sistemas e aumento da eficiência tecnológica da empresa.
+
+A estratégia adotada priorizou serviços de fácil implantação, baixo custo inicial e alta capacidade de automação, visando otimizar a infraestrutura atual e reduzir gastos com servidores locais e manutenção.
+
+---
+
+# Descrição do Projeto
+
+O projeto de implementação foi dividido em 3 etapas, cada uma com objetivos específicos relacionados à modernização da infraestrutura tecnológica da empresa.
+
+---
+
+## Etapa 1
+
+* **Nome da ferramenta:** Amazon EC2
+* **Foco da ferramenta:** Migração de servidores físicos para máquinas virtuais em nuvem.
+* **Descrição de caso de uso:**
+
+A empresa possuía servidores físicos com altos custos de energia, manutenção e baixa escalabilidade. Com a implementação do Amazon EC2, foi possível migrar aplicações internas para instâncias em nuvem, permitindo pagamento sob demanda e melhor aproveitamento de recursos computacionais.
+
+A utilização do EC2 proporcionou:
+
+* Redução de custos com hardware;
+* Maior disponibilidade dos sistemas;
+* Escalabilidade automática conforme demanda;
+* Redução de custos de manutenção física.
+
+---
+
+## Etapa 2
+
+* **Nome da ferramenta:** Amazon S3
+* **Foco da ferramenta:** Armazenamento seguro e econômico de arquivos corporativos.
+* **Descrição de caso de uso:**
+
+Os arquivos da empresa estavam armazenados em servidores locais, gerando custos elevados de backup e risco de perda de dados. O Amazon S3 foi implementado para centralizar o armazenamento de documentos, backups e relatórios corporativos.
+
+Os principais benefícios observados foram:
+
+* Alta durabilidade dos arquivos;
+* Redução de custos com infraestrutura de armazenamento;
+* Backup automatizado;
+* Facilidade de acesso remoto aos arquivos;
+* Segurança avançada com controle de permissões.
+
+---
+
+## Etapa 3
+
+* **Nome da ferramenta:** AWS Lambda
+* **Foco da ferramenta:** Automação de processos sem necessidade de servidores dedicados.
+* **Descrição de caso de uso:**
+
+A empresa executava diversas rotinas automatizadas em servidores que permaneciam ligados continuamente, aumentando os custos operacionais. Com a implementação do AWS Lambda, os processos passaram a ser executados apenas quando acionados.
+
+Exemplos de automações implementadas:
+
+* Processamento automático de arquivos;
+* Envio de notificações;
+* Rotinas de integração de dados;
+* Execução programada de scripts.
+
+Os ganhos obtidos incluíram:
+
+* Redução significativa de custos computacionais;
+* Eliminação da necessidade de servidores ativos 24 horas;
+* Maior eficiência operacional;
+* Facilidade de manutenção das rotinas.
+
+---
+
+# Conclusão
+
+A implementação dos serviços AWS na empresa **Abstergo Industries** trouxe benefícios importantes relacionados à redução de custos, escalabilidade e modernização da infraestrutura tecnológica.
+
+Com a adoção do Amazon EC2, Amazon S3 e AWS Lambda, a empresa passou a contar com uma arquitetura mais eficiente, segura e flexível, reduzindo despesas operacionais e aumentando a produtividade das equipes técnicas.
+
+Recomenda-se a continuidade da utilização das ferramentas implementadas, além da avaliação constante de novos serviços em nuvem que possam ampliar ainda mais a eficiência dos processos corporativos.
+
+---
+
+**Assinatura do Responsável pelo Projeto:**
+
+Victor
